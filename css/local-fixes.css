@@ -172,7 +172,7 @@ h1 em, h2 em, h3 em {
 
 /* Link Styling - Original Site Parity */
 .sqs-html-content a,
-.content-wrapper a:not(.sqs-block-button-element) {
+.content-wrapper a:not(.sqs-block-button-element):not(.sqs-block-image-link):not([data-sqsp-image-block-link]) {
     color: inherit !important;
     text-decoration: none !important;
     border-bottom: 2px solid #00a88f; /* Brand Cyan */
@@ -183,15 +183,15 @@ h1 em, h2 em, h3 em {
 section.black .sqs-html-content a,
 section.dark .sqs-html-content a,
 section.bright .sqs-html-content a,
-section.black .content-wrapper a:not(.sqs-block-button-element),
-section.dark .content-wrapper a:not(.sqs-block-button-element),
-section.bright .content-wrapper a:not(.sqs-block-button-element) {
+section.black .content-wrapper a:not(.sqs-block-button-element):not(.sqs-block-image-link):not([data-sqsp-image-block-link]),
+section.dark .content-wrapper a:not(.sqs-block-button-element):not(.sqs-block-image-link):not([data-sqsp-image-block-link]),
+section.bright .content-wrapper a:not(.sqs-block-button-element):not(.sqs-block-image-link):not([data-sqsp-image-block-link]) {
     border-bottom-color: #ffffff;
     color: #ffffff !important;
 }
 
 .sqs-html-content a:hover,
-.content-wrapper a:not(.sqs-block-button-element):hover {
+.content-wrapper a:not(.sqs-block-button-element):not(.sqs-block-image-link):not([data-sqsp-image-block-link]):hover {
     opacity: 0.7;
     border-bottom-width: 3px;
 }
@@ -312,4 +312,8 @@ section.is-paused .background-pause-button.paused {
 .content-wrapper {
     max-width: 1200px !important;
     margin: 0 auto !important;
+}
+/* Client Logo Section Spacing */
+#block-yui_3_17_2_1_1738920859280_15444 {
+    margin-bottom: 40px !important;
 }
