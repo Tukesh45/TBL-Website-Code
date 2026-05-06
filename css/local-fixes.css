@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+/* Global Font Override */
+* {
+    font-family: 'Philosopher', sans-serif !important;
+}
+
+/* Specific Font Styling for Emphasized Text */
+h1 em, h2 em, h3 em, p em {
+    font-family: 'Philosopher', sans-serif !important;
+    font-style: italic !important;
+}
+
+/* Sticky Header Fix & Hide on Scroll Down */
+#header, .header {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999 !important;
+    background-color: transparent;
+    transition: background-color 0.3s ease, transform 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    will-change: transform;
+}
+
+.header.scrolled {
+    background-color: #013b3b !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.header.scrolled .header-background {
+    background-color: transparent !important;
+    opacity: 0 !important;
+}
+
+.header.scrolled .header-nav-item a,
+.header.scrolled .header-title-text a,
+.header.scrolled .header-nav-folder-title,
+.header.scrolled .header-skip-link {
+    color: #ffffff !important;
+}
+
+.header.scrolled .header-display-desktop .header-title-logo img {
+    filter: brightness(0) invert(1); /* Make logo white if it's an image */
+}
+
+/* Ensure content doesn't get hidden under fixed header */
+#siteWrapper {
+    padding-top: 0; /* Squarespace usually handles this with transform or padding on first section */
+}
+
+/* Testimonial Carousel Fix */
+.user-items-list-carousel__slides {
+    display: flex !important;
+    transition: transform 0.5s ease-in-out;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    width: 100%;
+}
+
+.user-items-list-carousel__slide {
+    flex: 0 0 33.333% !important;
+    box-sizing: border-box;
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
+}
+
+@media (max-width: 768px) {
+    .user-items-list-carousel__slide {
+        flex: 0 0 100% !important;
+    }
+}
+
+.user-items-list-carousel__slides-revealer {
+    overflow: hidden !important;
+    width: 100%;
+}
+
+/* Arrow fixes */
+.user-items-list-carousel__arrow-button {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.user-items-list-carousel__arrow-icon-background {
+    fill: #00a88f !important;
+}
+
+/* Contact Form Styling */
+.local-contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.local-contact-form .field-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.local-contact-form .form-item {
+    flex: 1 1 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+.local-contact-form .form-item.full-width {
+    flex: 1 1 100%;
+}
+
+.local-contact-form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.local-contact-form input, .local-contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.local-contact-form button {
+    background: #00a88f;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+.local-contact-form button:hover {
+    background: #008f7a;
+}
+
+/* Typography Fixes for Why, What, How, Team pages */
+h1, h2, h3 {
+    font-family: inherit; /* Keep parent font for the "Why:" part */
+}
+
+/* Typography Fixes for Why, What, How, Team pages */
+h1, h2, h3 {
+    font-family: 'Philosopher', sans-serif !important;
+}
+
+h1 em, h2 em, h3 em {
+    font-family: 'Philosopher', sans-serif !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.01em;
+}
+
+/* Hero Section Headings */
+.sqs-html-content h1, 
+.sqs-html-content h2 {
+    line-height: 1.2 !important;
+    margin-bottom: 0.5em !important;
+    font-size: clamp(2.5rem, 5vw, 4.5rem) !important; /* Responsive large headings */
+}
+
+/* Link Styling - Original Site Parity */
+.sqs-html-content a,
+.content-wrapper a:not(.sqs-block-button-element) {
+    color: inherit !important;
+    text-decoration: none !important;
+    border-bottom: 2px solid #00a88f; /* Brand Cyan */
+    transition: all 0.2s ease;
+}
+
+/* White underlines for links on dark/black/bright-teal sections */
+section.black .sqs-html-content a,
+section.dark .sqs-html-content a,
+section.bright .sqs-html-content a,
+section.black .content-wrapper a:not(.sqs-block-button-element),
+section.dark .content-wrapper a:not(.sqs-block-button-element),
+section.bright .content-wrapper a:not(.sqs-block-button-element) {
+    border-bottom-color: #ffffff;
+    color: #ffffff !important;
+}
+
+.sqs-html-content a:hover,
+.content-wrapper a:not(.sqs-block-button-element):hover {
+    opacity: 0.7;
+    border-bottom-width: 3px;
+}
+
+/* Background Animation Canvas Styling */
+.background-fx-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* Background Pause Button Styling */
+.background-pause-button {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.background-pause-button:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.6);
+    transform: scale(1.1);
+}
+
+.background-pause-button:active {
+    transform: scale(0.95);
+}
+
+/* Visibility toggles */
+.background-pause-button:not(.paused) {
+    display: flex;
+}
+
+section.is-paused .background-pause-button:not(.paused) {
+    display: none;
+}
+
+section.is-paused .background-pause-button.paused {
+    display: flex;
+}
+
+/* Icons */
+.background-pause-button::after {
+    content: '';
+    display: block;
+    transition: all 0.2s ease;
+}
+
+/* Pause Icon */
+.background-pause-button:not(.paused)::after {
+    width: 12px;
+    height: 16px;
+    border-left: 4px solid white;
+    border-right: 4px solid white;
+    border-top: none;
+    border-bottom: none;
+}
+
+/* Play Icon */
+.background-pause-button.paused::after {
+    width: 0;
+    height: 0;
+    border-left: 16px solid white;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    margin-left: 5px;
+}
+
+/* Section Spacing & Layout */
+.page-section {
+    padding-top: 10vh !important;
+    padding-bottom: 10vh !important;
+}
+
+.section-height--medium {
+    min-height: 60vh !important;
+}
+
+.section-height--small {
+    min-height: 40vh !important;
+}
+
+/* Team Page Refinements */
+.sqs-html-content blockquote {
+    margin: 1.5em 0 !important;
+    border-left: none !important;
+    padding-left: 0 !important;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: #00a88f;
+}
+
+.sqs-html-content blockquote a {
+    border-bottom-width: 1px !important;
+}
+
+/* Content Width Normalization */
+.content-wrapper {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+}
